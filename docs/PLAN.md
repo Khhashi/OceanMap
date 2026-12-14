@@ -45,4 +45,4 @@ A user can find an area, choose depth and time, understand current conditions an
 
 ## 6. Way of working
 
-One issue per well-defined task, small pull requests in English and expert review of ocean data. No dates have been set.
+One issue per well-defined task, pull requests of about 150–200 lines of code in English and expert review of ocean data. No dates have been set.
