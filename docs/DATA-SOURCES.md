@@ -1,26 +1,26 @@
-# Datakilder
+# Data Sources
 
-**[README](../README.md)** | **[Arkitektur](ARCHITECTURE.md)**
+**[README](../README.md)** | **[Architecture](ARCHITECTURE.md)**
 
-Kandidater, ikke ferdige integrasjoner. Kontroller vilkår, variabler, geografisk dekning og datatilgang før implementering.
+Candidates, not finished integrations. Check terms, variables, geographic coverage and data access before implementation.
 
-| Kilde | Planlagt bruk |
+| Source | Planned use |
 |---|---|
-| [NorKyst](https://norkyst.github.io/model_doc/index.html) | Modellerte strømkomponenter, temperatur og saltholdighet på ulike dybder |
-| [MET Norway THREDDS](https://thredds.met.no/) | Katalog for relevante NetCDF-modellprodukter, historikk og prognoser der tilgjengelig |
-| [Havforskningsinstituttets strømkatalog](https://stromkatalogen.hi.no/) | Supplerende strømdata og faglig sammenligning |
-| [Copernicus Marine](https://data.marine.copernicus.eu/) | Havdata for større geografiske områder |
-| [Kartverket](https://www.kartverket.no/api-og-data/terrengdata) | Offentlige terreng- og dybdedata der tillatt |
-| [MAREANO](https://www.mareano.no/) | Offentlig tilgjengelig havbunnsinformasjon |
-| [BarentsWatch](https://developer.barentswatch.no/) | Eventuelle havbrukslokaliteter og relevante indikatorer, etter tilgangsavklaring |
+| [NorKyst](https://norkyst.github.io/model_doc/index.html) | Modelled current components, temperature and salinity at different depths |
+| [MET Norway THREDDS](https://thredds.met.no/) | Catalogue of relevant NetCDF model products, history and forecasts where available |
+| [Institute of Marine Research current catalogue](https://stromkatalogen.hi.no/) | Additional current data and scientific comparison |
+| [Copernicus Marine](https://data.marine.copernicus.eu/) | Ocean data for larger geographic areas |
+| [Norwegian Mapping Authority (Kartverket)](https://www.kartverket.no/api-og-data/terrengdata) | Public terrain and depth data where allowed |
+| [MAREANO](https://www.mareano.no/) | Publicly available seabed information |
+| [BarentsWatch](https://developer.barentswatch.no/) | Possible aquaculture sites and relevant indicators, once access is clarified |
 
-## Før import
+## Before import
 
-1. Finn konkret datasett og dokumenter modellversjon, tilgang, lisens og kreditering.
-2. Kontroller rutenett, oppløsning, dybdekoordinater, tidsdekning, enheter og landmasker.
-3. Hent et begrenset utsnitt via tillatt grensesnitt, for eksempel OPeNDAP eller NetCDF-nedlasting når støttet.
-4. Valider mot originaldata og eventuelle tilgjengelige målinger.
-5. Lagre metadata, dataversjon og kontrollsum sammen med beregnede produkter.
-6. Vis modellens begrensninger, manglende data og tidspunkt i grensesnittet.
+1. Find the specific dataset and document model version, access, licence and attribution.
+2. Check grid, resolution, depth coordinates, time coverage, units and land masks.
+3. Fetch a limited subset through an allowed interface, for example OPeNDAP or NetCDF download where supported.
+4. Validate against the original data and any available measurements.
+5. Store metadata, data version and checksum together with derived products.
+6. Show the model's limitations, missing data and timestamps in the interface.
 
-NorKyst er førstevalg, men grov modelloppløsning kan gi utilstrekkelig lokal presisjon i trange fjorder og rundt enkeltanlegg. Oksygen er ikke en bekreftet MVP-variabel og skal kun vises når en relevant, godkjent kilde er integrert. Ikke omgå tilgangsrestriksjoner for detaljerte dybdedata. Tredjepartsdata omfattes ikke automatisk av MIT-lisensen.
+NorKyst is the first choice, but coarse model resolution may give too little local precision in narrow fjords and around individual sites. Oxygen is not a confirmed MVP variable and will only be shown once a relevant, approved source has been integrated. Do not bypass access restrictions on detailed depth data. Third-party data is not automatically covered by the MIT License.

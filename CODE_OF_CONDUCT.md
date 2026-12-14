@@ -1,19 +1,19 @@
-# Regler for oppførsel
+# Code of Conduct
 
-Alle skal kunne delta i OceanMap uten å bli trakassert eller diskriminert.
+Everyone should be able to take part in OceanMap without harassment or discrimination.
 
-## Vi ønsker
+## We expect
 
-- Vennlig og inkluderende språk
-- Respekt for andres meninger og erfaringer
-- Saklig kritikk, og vilje til å ta imot den
+- Friendly and inclusive language
+- Respect for other people's opinions and experiences
+- Constructive criticism, and willingness to accept it
 
-## Vi godtar ikke
+## We do not accept
 
-- Trakassering, trusler eller diskriminering
-- Personangrep og nedsettende kommentarer
-- Deling av andres private opplysninger uten samtykke
+- Harassment, threats or discrimination
+- Personal attacks and demeaning comments
+- Sharing other people's private information without consent
 
-## Hvis noe skjer
+## If something happens
 
-Ta kontakt med [eieren av prosjektet](https://github.com/Khhashi). Brudd kan føre til advarsel, sletting av innhold eller utestengelse.
+Contact the [project owner](https://github.com/Khhashi). Violations may lead to a warning, removal of content or a ban.

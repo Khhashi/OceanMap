@@ -1,48 +1,48 @@
-# OceanMap – Prosjektplan
+# OceanMap – Project Plan
 
-**[README](../README.md)** | **[Arkitektur](ARCHITECTURE.md)** | **[Datakilder](DATA-SOURCES.md)**
+**[README](../README.md)** | **[Architecture](ARCHITECTURE.md)** | **[Data sources](DATA-SOURCES.md)**
 
-## 1. Mål
+## 1. Goal
 
-Gjøre modellerte havdata lettere å forstå gjennom interaktiv 3D-visualisering og kildebasert AI. Første målgruppe er fagpersoner i norsk havbruk. Betalingsvilje og konkrete arbeidsbehov må undersøkes.
+Make modelled ocean data easier to understand through interactive 3D visualisation and source-based AI. The first target group is professionals in Norwegian aquaculture. Willingness to pay and specific work needs must be investigated.
 
-## 2. Første versjon (MVP)
+## 2. First version (MVP)
 
-Start med Hardangerfjorden og offentlig tilgjengelige NorKyst-data. Brukeren skal velge posisjon, tidspunkt og tilgjengelig dybde, se strømstyrke og strømretning på kartet og sammenligne vertikale profiler. Temperatur og saltholdighet legges til når datagrunnlaget er avklart. AI forklarer beregnede resultater med kilde, modellversjon og usikkerhet.
+Start with Hardangerfjorden and publicly available NorKyst data. The user should be able to choose a position, time and available depth, see current speed and direction on the map and compare vertical profiles. Temperature and salinity will be added once the data basis is clear. The AI explains calculated results with source, model version and uncertainty.
 
-Ikke bygg en generell digital tvilling av hele havet. Ingen autonom styring, navigasjon, presise anleggsprognoser eller biologiske risikovarsler i MVP. Modelloppløsningen må vurderes mot lokal fjordgeometri og behov.
+Do not build a general digital twin of the whole ocean. No autonomous control, navigation, precise site forecasts or biological risk alerts in the MVP. Model resolution must be assessed against local fjord geometry and needs.
 
-## 3. Utviklingsplan
+## 3. Development plan
 
-| Fase | Leveranse | Ferdig når |
+| Phase | Deliverable | Done when |
 |---|---|---|
-| 1. Grunnlag | Brukerintervjuer, datakilder, lisenser | Konkret arbeidsoppgave og lovlig datagrunnlag avklart |
-| 2. Grensesnitt | Mørk dashboardstil, søk, kart og lagkontroller | Hovedflyt og dybdevalg kan testes |
-| 3. Dataintegrasjon | NorKyst, NetCDF, tid, dybde, metadata | Verdier kan spores tilbake til originaldata |
-| 4. 3D-visualisering | Kart, strømvektorer, havbunn og dybdeprofil | Visning stemmer med validerte data |
-| 5. Tidsanalyse | Historikk, modellprognoser og sammenligning | Tid, datadekning og prognosetype er tydelig |
-| 6. AI-analytiker | Spørsmål, dataverktøy, 3D-styring og kilder | AI bruker faktiske beregninger og avstår ved datamangel |
-| 7. Pilot | Testing med havbruksbrukere og fagperson | Feil, ytelse og bruksnytte evaluert |
-| 8. Videreutvikling | Lokaliteter, rapporter og flere havområder | Utvidelse begrunnet i pilot og datadekning |
+| 1. Foundation | User interviews, data sources, licences | A specific work task and a lawful data basis are clear |
+| 2. Interface | Dark dashboard style, search, map and layer controls | The main flow and depth selection can be tested |
+| 3. Data integration | NorKyst, NetCDF, time, depth, metadata | Values can be traced back to the original data |
+| 4. 3D visualisation | Map, current vectors, seabed and depth profile | The view matches validated data |
+| 5. Time analysis | History, model forecasts and comparison | Time, data coverage and forecast type are clear |
+| 6. AI analyst | Questions, data tools, 3D control and sources | The AI uses actual calculations and holds back when data is missing |
+| 7. Pilot | Testing with aquaculture users and an expert | Errors, performance and usefulness evaluated |
+| 8. Further development | Sites, reports and more ocean areas | Expansion justified by the pilot and data coverage |
 
-## 4. Arbeidsliste
+## 4. Task list
 
-- [ ] Intervjue havbruksaktører og oseanografer
-- [ ] Verifisere NorKyst-katalog, lisens, variabler og historisk dekning
-- [ ] Velge et avgrenset område i Hardangerfjorden
-- [ ] Lage dashboard og kartnavigasjon
-- [ ] Importere et lite godkjent NetCDF-datasett
-- [ ] Validere koordinater, dybdenivåer, enheter og strømkomponenter
-- [ ] Lage strømvektorer, lag og tidslinje
-- [ ] Lage vertikal profil og sammenligning
-- [ ] Lage kildebasert AI med tillatte analyseverktøy
-- [ ] Teste manglende data, modellusikkerhet og ytelse
-- [ ] Gjennomføre pilot og vurdere betalingsvilje
+- [ ] Interview aquaculture companies and oceanographers
+- [ ] Verify the NorKyst catalogue, licence, variables and historical coverage
+- [ ] Choose a limited area in Hardangerfjorden
+- [ ] Build the dashboard and map navigation
+- [ ] Import a small approved NetCDF dataset
+- [ ] Validate coordinates, depth levels, units and current components
+- [ ] Build current vectors, layers and timeline
+- [ ] Build the vertical profile and comparison
+- [ ] Build source-based AI with allowed analysis tools
+- [ ] Test missing data, model uncertainty and performance
+- [ ] Run a pilot and assess willingness to pay
 
-## 5. Suksesskriterier
+## 5. Success criteria
 
-En bruker kan finne et område, velge dybde og tidspunkt, forstå strømforhold og hente en etterprøvbar sammenligning uten å håndtere rå NetCDF-filer. Sammenlign med eksisterende arbeidsflyt på tidsbruk, korrekthet og brukervennlighet.
+A user can find an area, choose depth and time, understand current conditions and get a verifiable comparison without handling raw NetCDF files. Compare with existing workflows on time spent, correctness and usability.
 
-## 6. Arbeidsform
+## 6. Way of working
 
-Én issue per avgrenset oppgave, små pull requests på norsk og faglig kontroll av havdata. Ingen datoer er fastsatt.
+One issue per well-defined task, small pull requests in English and expert review of ocean data. No dates have been set.

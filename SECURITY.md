@@ -1,13 +1,13 @@
-# Sikkerhetspolicy
+# Security Policy
 
-Ikke legg sårbarhetsdetaljer i en offentlig issue. Bruk privat sårbarhetsrapportering under Security hvis tilgjengelig, eller be prosjekteier om privat kontakt.
+Do not put vulnerability details in a public issue. Use private vulnerability reporting under Security if available, or ask the project owner for private contact.
 
-## Planlagte krav
+## Planned requirements
 
-- API-nøkler på serveren, aldri i klient eller repo
-- Tilgangskontroll og validering av spørringer og AI-verktøykall
-- Begrensning av kostbare datauttak, rate limits og avhengighetsskanning
-- Ingen innsamling eller publisering av data med tilgangsrestriksjoner
-- Sporbarhet, tydelig usikkerhet og ingen navigasjons- eller sikkerhetskritiske anbefalinger
+- API keys on the server, never in the client or the repository
+- Access control and validation of queries and AI tool calls
+- Limits on costly data extraction, rate limits and dependency scanning
+- No collection or publication of access-restricted data
+- Traceability, clearly stated uncertainty and no navigation or safety-critical recommendations
 
-Kontrollene er ikke implementert ennå.
+These controls have not been implemented yet.

@@ -1,12 +1,12 @@
-# Bidra til OceanMap
+# Contributing to OceanMap
 
-Takk for at du vil bidra!
+Thanks for wanting to contribute!
 
-1. Finn eller opprett en issue.
-2. Lag en egen gren.
-3. Gjør endringen og legg til relevante tester når kode finnes.
-4. Åpne en pull request som lukker issuen.
+1. Find or create an issue.
+2. Create a separate branch.
+3. Make your change and add relevant tests once there is code.
+4. Open a pull request that closes the issue.
 
-Én issue per pull request, helst under 300 linjer. Skriv commit-meldinger og beskrivelser på norsk. Oppdater dokumentasjon ved endringer. Nye datakilder skal ha dokumentert opphav og rettigheter. Ikke legg API-nøkler, begrensede dybdedata eller ulisensierte datasett i repoet.
+One issue per pull request, preferably under 300 lines. Write commit messages and descriptions in English. Update the documentation when you make changes. New data sources must have documented origin and rights. Do not add API keys, restricted depth data or unlicensed datasets to the repository.
 
-Prosjektet er i planleggingsfasen.
+The project is in the planning stage.

@@ -1,8 +1,8 @@
-<img src="docs/screenshots/readme/logo.svg" width="72" alt="OceanMap-logo" />
+<img src="docs/screenshots/readme/logo.svg" width="72" alt="OceanMap logo" />
 
 # OceanMap
 
-![Status](https://img.shields.io/badge/status-planlegging-168BD2)
+![Status](https://img.shields.io/badge/status-planning-168BD2)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![CesiumJS](https://img.shields.io/badge/CesiumJS-38A6DE)
@@ -11,32 +11,32 @@
 
 AI-powered ocean intelligence platform for exploring ocean currents, temperature and underwater terrain in 3D using real ocean data.
 
-**[Prosjektplan](docs/PLAN.md)** | **[Arkitektur](docs/ARCHITECTURE.md)** | **[Design](docs/DESIGN.md)** | **[Bidrag](CONTRIBUTING.md)**
+**[Project plan](docs/PLAN.md)** | **[Architecture](docs/ARCHITECTURE.md)** | **[Design](docs/DESIGN.md)** | **[Contributing](CONTRIBUTING.md)**
 
 > [!WARNING]
-> **Planleggingsfase:** Appen er ikke bygget ennå. OceanMap er ikke et navigasjonssystem eller et validert beslutningsverktøy for sikkerhetskritiske operasjoner. Ingen dataintegrasjoner eller prognoser er implementert ennå.
+> **Planning stage:** The app is not built yet. OceanMap is not a navigation system or a validated decision tool for safety-critical operations. No data integrations or forecasts have been implemented yet.
 
-## Planlagte funksjoner
+## Planned features
 
-- Utforsk norskekysten og havbunnen i 3D
-- Visualiser havstrømmer på ulike dybder
-- Undersøk temperatur, saltholdighet og historiske data
-- Spill av modellerte havprognoser langs en tidslinje
-- Sammenlign strømforhold ved utvalgte havbrukslokaliteter
-- Still spørsmål til AI og få kildebaserte analyser
+- Explore the Norwegian coast and the seabed in 3D
+- Visualise ocean currents at different depths
+- Examine temperature, salinity and historical data
+- Play back modelled ocean forecasts along a timeline
+- Compare current conditions at selected aquaculture sites
+- Ask the AI questions and get source-based analyses
 
-## Teknologi
+## Technology
 
 Next.js, TypeScript, Tailwind CSS · CesiumJS · Python, FastAPI, xarray · PostgreSQL, PostGIS · OpenAI API · GitHub Actions
 
-## Ressurser
+## Resources
 
-- [Prosjektplan](docs/PLAN.md)
-- [Arkitektur](docs/ARCHITECTURE.md)
-- [Datakilder](docs/DATA-SOURCES.md)
+- [Project plan](docs/PLAN.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Data sources](docs/DATA-SOURCES.md)
 - [Design](docs/DESIGN.md)
-- [Testplan](docs/TESTING.md)
-- [Bidragsguide](CONTRIBUTING.md)
-- [Retningslinjer for god oppførsel](CODE_OF_CONDUCT.md)
-- [Sikkerhetspolicy](SECURITY.md)
-- [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
+- [Test plan](docs/TESTING.md)
+- [Contributing guide](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [MIT License](LICENSE)

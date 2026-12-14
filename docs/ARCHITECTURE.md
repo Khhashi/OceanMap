@@ -1,53 +1,53 @@
-# OceanMap – Arkitektur
+# OceanMap – Architecture
 
-Planlagt arkitektur. Ingen komponenter er implementert.
+Planned architecture. No components have been implemented.
 
-**[README](../README.md)** | **[Prosjektplan](PLAN.md)** | **[Datakilder](DATA-SOURCES.md)**
+**[README](../README.md)** | **[Project plan](PLAN.md)** | **[Data sources](DATA-SOURCES.md)**
 
-## Systemoversikt
+## System overview
 
 ```mermaid
 flowchart LR
-  D[NorKyst og åpne datakilder] --> I[Python / xarray]
-  I --> V[Datavalidering]
-  V --> O[Objektlager / modellutdrag]
+  D[NorKyst and open data sources] --> I[Python / xarray]
+  I --> V[Data validation]
+  V --> O[Object storage / model subsets]
   V --> P[(PostgreSQL / PostGIS)]
-  U[Bruker] --> W[Next.js]
+  U[User] --> W[Next.js]
   W --> A[FastAPI]
   A --> O
   A --> P
-  A --> L[AI-agent]
-  L -->|Tillatte analyseverktøy| A
-  A -->|Data og validerte handlinger| W
-  W --> C[CesiumJS / 3D-kart]
+  A --> L[AI agent]
+  L -->|Allowed analysis tools| A
+  A -->|Data and validated actions| W
+  W --> C[CesiumJS / 3D map]
 ```
 
-| Komponent | Ansvar |
+| Component | Responsibility |
 |---|---|
-| Next.js / TypeScript | Dashboard, søk, filtre, profiler og tidslinje |
-| CesiumJS | Geografisk 3D-visning, terreng og strømvisualisering |
-| Python / xarray | Lese NetCDF, avgrense data og beregne profiler |
-| FastAPI | Spørringer, metadata, analyse og tilgangskontroll |
-| PostgreSQL / PostGIS | Områder, lokaliteter, kilderegister og romlige søk |
-| Objektlager | Cache av godkjente modellutdrag og visningsdata |
-| AI-agent | Forklaringer og verktøykall basert på beregnede resultater |
+| Next.js / TypeScript | Dashboard, search, filters, profiles and timeline |
+| CesiumJS | Geographic 3D view, terrain and current visualisation |
+| Python / xarray | Read NetCDF, subset data and calculate profiles |
+| FastAPI | Queries, metadata, analysis and access control |
+| PostgreSQL / PostGIS | Areas, sites, source register and spatial queries |
+| Object storage | Cache of approved model subsets and display data |
+| AI agent | Explanations and tool calls based on calculated results |
 
-## Datamodell
+## Data model
 
-- sources: utgiver, URL, lisens, modellversjon og oppdateringstid
-- model_runs: kjøretid, gyldighetstid, variabler, rutenett og vertikalkoordinat
-- regions og locations: geografiske områder og eventuelle offentlige lokaliteter
-- cached_subsets: utsnitt, tidsrom, dybdenivå, kilde og kontrollsum
-- analysis_runs: parametere, resultat, enheter og sporbarhet
+- sources: publisher, URL, licence, model version and update time
+- model_runs: run time, valid time, variables, grid and vertical coordinate
+- regions and locations: geographic areas and any public sites
+- cached_subsets: extent, time range, depth level, source and checksum
+- analysis_runs: parameters, result, units and traceability
 
-## Analyse
+## Analysis
 
-Regn strømstyrke fra validerte øst- og nordkomponenter med sqrt(u² + v²). Roter eventuelle rutenettorienterte komponenter til geografisk retning før visning. Dokumenter retningskonvensjon, koordinatsystem, vertikale koordinater, interpolasjon og landmasker. Skille målinger, historiske modellberegninger og prognoser. Manglende data må ikke fylles med oppdiktede verdier.
+Calculate current speed from validated east and north components with sqrt(u² + v²). Rotate any grid-oriented components to geographic direction before display. Document the direction convention, coordinate system, vertical coordinates, interpolation and land masks. Keep measurements, historical model runs and forecasts apart. Missing data must not be filled with made-up values.
 
-## AI-agent
+## AI agent
 
-Agenten bruker avgrensede verktøy som get_current_profile, compare_locations og get_forecast. Serveren utfører beregninger. AI forklarer resultatene, viser kilde, tidspunkt og usikkerhet, og kan foreslå tillatte kartoperasjoner. Ingen fri kjøring av kode, vilkårlige nettverkskall eller operative sikkerhetsråd.
+The agent uses limited tools such as get_current_profile, compare_locations and get_forecast. The server does the calculations. The AI explains the results, shows source, time and uncertainty, and can suggest allowed map operations. No free code execution, arbitrary network calls or operational safety advice.
 
-## Drift og kvalitet
+## Operations and quality
 
-Bruk cache, begrensede spørringer, versjonerte modellutdrag og asynkron import ved behov. Test ytelse, datavalidering, tilgangskontroll, tilgjengelighet og faglig korrekthet. Teknologivalgene er foreløpige.
+Use caching, limited queries, versioned model subsets and asynchronous import when needed. Test performance, data validation, access control, accessibility and scientific correctness. The technology choices are preliminary.

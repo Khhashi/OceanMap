@@ -1,15 +1,15 @@
 # OceanMap – Design
 
-Designretningen viderefører det godkjente Oceanix-konseptet under navnet OceanMap. Mørk marineblå bakgrunn, cyan aksenter og et stort geografisk 3D-kart.
+The design direction continues the approved Oceanix concept under the name OceanMap. Dark navy background, cyan accents and a large geographic 3D map.
 
-- Venstre: oversikt, 3D-kart, havstrømmer, temperatur, saltholdighet, terreng, analyse og rapporter.
-- Midten: norsk fjordlandskap, strømvektorer, lagkontroller, dybdevalg, skala og tidslinje.
-- Høyre: AI-analytiker med kildehenvisninger, valgt område og nøkkeltall.
-- Nederst: temperaturserie, vertikal profil, strømrose og tilgjengelige modellprognoser.
-- Mobil: kart først, analyse og filtre i separate paneler.
+- Left: overview, 3D map, ocean currents, temperature, salinity, terrain, analysis and reports.
+- Centre: Norwegian fjord landscape, current vectors, layer controls, depth selection, scale and timeline.
+- Right: AI analyst with source references, selected area and key figures.
+- Bottom: temperature series, vertical profile, current rose and available model forecasts.
+- Mobile: map first, with analysis and filters in separate panels.
 
-## Designkrav
+## Design requirements
 
-Vis enheter, dybde, modellversjon, gyldighetstid og datakilde. Skill prognoser fra observasjoner. Bruk ikke «live» med mindre data faktisk støtter det. Illustrasjonsverdier i konseptet er ikke ekte målinger; oksygen og andre ubekreftede variabler skjules i MVP.
+Show units, depth, model version, valid time and data source. Keep forecasts apart from observations. Do not use "live" unless the data actually supports it. Example values in the concept are not real measurements; oxygen and other unconfirmed variables are hidden in the MVP.
 
-Det originale konseptbildet er ikke lastet opp til repoet ennå. Logoen er en enkel SVG til README.
+The original concept image has not been uploaded to the repository yet. The logo is a simple SVG for the README.
