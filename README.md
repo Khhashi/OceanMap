@@ -13,6 +13,9 @@ AI-powered ocean intelligence platform for exploring ocean currents, temperature
 
 **[Prosjektplan](docs/PLAN.md)** | **[Arkitektur](docs/ARCHITECTURE.md)** | **[Design](docs/DESIGN.md)** | **[Bidrag](CONTRIBUTING.md)**
 
+> [!WARNING]
+> **Planleggingsfase:** Appen er ikke bygget ennå. OceanMap er ikke et navigasjonssystem eller et validert beslutningsverktøy for sikkerhetskritiske operasjoner. Ingen dataintegrasjoner eller prognoser er implementert ennå.
+
 ## Planlagte funksjoner
 
 - Utforsk norskekysten og havbunnen i 3D
@@ -37,5 +40,3 @@ Next.js, TypeScript, Tailwind CSS · CesiumJS · Python, FastAPI, xarray · Post
 - [Retningslinjer for god oppførsel](CODE_OF_CONDUCT.md)
 - [Sikkerhetspolicy](SECURITY.md)
 - [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
-
-OceanMap er i planleggingsfasen. Det er ikke et navigasjonssystem eller et validert beslutningsverktøy for sikkerhetskritiske operasjoner. Ingen dataintegrasjoner eller prognoser er implementert ennå.
