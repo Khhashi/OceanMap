@@ -1,6 +1,6 @@
 # Regler for oppførsel
 
-Alle skal kunne delta i Nautiq uten å bli trakassert eller diskriminert.
+Alle skal kunne delta i OceanMap uten å bli trakassert eller diskriminert.
 
 ## Vi ønsker
 

@@ -1,4 +1,4 @@
-# Nautiq – Arkitektur
+# OceanMap – Arkitektur
 
 Planlagt arkitektur. Ingen komponenter er implementert.
 

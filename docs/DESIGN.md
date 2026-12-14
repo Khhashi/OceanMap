@@ -1,6 +1,6 @@
-# Nautiq – Design
+# OceanMap – Design
 
-Designretningen viderefører det godkjente Oceanix-konseptet under navnet Nautiq. Mørk marineblå bakgrunn, cyan aksenter og et stort geografisk 3D-kart.
+Designretningen viderefører det godkjente Oceanix-konseptet under navnet OceanMap. Mørk marineblå bakgrunn, cyan aksenter og et stort geografisk 3D-kart.
 
 - Venstre: oversikt, 3D-kart, havstrømmer, temperatur, saltholdighet, terreng, analyse og rapporter.
 - Midten: norsk fjordlandskap, strømvektorer, lagkontroller, dybdevalg, skala og tidslinje.

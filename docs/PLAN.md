@@ -1,4 +1,4 @@
-# Nautiq – Prosjektplan
+# OceanMap – Prosjektplan
 
 **[README](../README.md)** | **[Arkitektur](ARCHITECTURE.md)** | **[Datakilder](DATA-SOURCES.md)**
 

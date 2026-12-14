@@ -1,6 +1,6 @@
-<img src="docs/screenshots/readme/logo.svg" width="72" alt="Nautiq-logo" />
+<img src="docs/screenshots/readme/logo.svg" width="72" alt="OceanMap-logo" />
 
-# Nautiq
+# OceanMap
 
 ![Status](https://img.shields.io/badge/status-planlegging-168BD2)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
@@ -38,4 +38,4 @@ Next.js, TypeScript, Tailwind CSS · CesiumJS · Python, FastAPI, xarray · Post
 - [Sikkerhetspolicy](SECURITY.md)
 - [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
 
-Nautiq er i planleggingsfasen. Det er ikke et navigasjonssystem eller et validert beslutningsverktøy for sikkerhetskritiske operasjoner. Ingen dataintegrasjoner eller prognoser er implementert ennå.
+OceanMap er i planleggingsfasen. Det er ikke et navigasjonssystem eller et validert beslutningsverktøy for sikkerhetskritiske operasjoner. Ingen dataintegrasjoner eller prognoser er implementert ennå.

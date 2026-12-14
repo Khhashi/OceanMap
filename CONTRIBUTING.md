@@ -1,4 +1,4 @@
-# Bidra til Nautiq
+# Bidra til OceanMap
 
 Takk for at du vil bidra!
 
